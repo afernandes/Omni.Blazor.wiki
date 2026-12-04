@@ -1,0 +1,1 @@
+[Início](https://github.com/afernandes/Omni.Blazor/wiki/Home) · [Catálogo](https://github.com/afernandes/Omni.Blazor/wiki/Cat%C3%A1logo) · [Código da versão](https://github.com/afernandes/Omni.Blazor/tree/v0.12.0) · [Relatar problema](https://github.com/afernandes/Omni.Blazor/issues)
